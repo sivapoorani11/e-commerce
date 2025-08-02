@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niva Styles</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Add this in the <head> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><!--used to get icons from a icon library website-->
+
+</head>
+<body>
+    <!--navbar-->
+    <nav class="navbar">
+        <h1>Niva Styles</h1>
+        <div class="navbar-links">
+            <p class="nav-link"><a href="index.html">Home</a></p>
+            <p class="nav-link"><a href="collection.html">Collections</a></p>
+            <p class="nav-link"><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="shownavbar()">
+            <i class="fas fa-bars"></i><!--this creates the icon by getting it from icon library-->
+        </div>
+    </nav>
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closenavbar()">
+            <i class="fa-solid fa-xmark"></i><!--for X mark in side bar-->
+        </p>
+        <div class="side-navbar-links">
+            <p class="side-nav-link"><a href="index.html">Home</a></p>
+            <p class="side-nav-link"><a href="collection.html">Collections</a></p>
+            <p class="side-nav-link"><a href="contact.html">Contact</a></p>
+        </div>
+    </div>
+    <!--contact us-->
+    
+        
+    <form class="contact-us">
+        <div class="backspace">
+            <div class="contact">
+                
+                <h3>Contact Us</h3>
+                <div>
+                    <label>Name:</label><br>
+                    <input type="text" id="name">
+                </div>
+                <div>
+                    <label>Email:</label><br>
+                    <input type="email" id="email">
+                </div>
+                <div>
+                    <label>Message:</label><br>
+                    <textarea id="msg"></textarea>
+                </div>
+                <button id="submit" onclick="clicksubmit()">Submit</button>
+            </div>
+            
+        </div>
+    </form>
+    
+    <!--footer-->
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingtext">Niva Styles</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit cum numquam sint! Quasi necessitatibus deserunt ad, ex accusantium explicabo impedit!</p>
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-instagram" style="color:#ffffff;"></i>
+                    <i class="fa-brands fa-twitter" style="color:#ffffff;"></i>
+                    <i class="fa-brands fa-facebook" style="color:#ffffff;"></i>
+                </div>
+            </div>
+            <p>@123Nivastyles.com</p>
+        </div>
+    </div>
+    
+    <script src="collection.js"></script>
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+    
+</body>
+</html>

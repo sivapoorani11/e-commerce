@@ -1,0 +1,247 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.navbar-links{
+    display:flex;
+    column-gap: 15px;
+    
+}
+.navbar-links a{
+    text-decoration: none;
+    color:rgb(0, 0, 37);
+}
+.navbar-links a:hover{
+    text-decoration: underline;
+    color:rgb(0, 0, 37);
+}
+.navbar-menu-toggle{
+    display: none;
+}
+/*media query*/
+@media screen and (max-width:600px){
+    .navbar-menu-toggle{
+        display:block;
+    }
+    .navbar-links{
+        display:none;
+    }
+    .header-img{
+        display:none;
+    }
+    .service-container-1{
+        display:none;
+    }
+    .service-container-2{
+        flex-direction: column;
+        
+    }
+    
+}
+
+.side-navbar{
+    background-color:rgb(0, 0, 37);
+    width:25%;
+    height:100%;
+    position: fixed;/*this position is used because the navbar should stay fixed even while other things in the background are able to scroll*/
+    top:0;
+    left:-60%;
+    padding:30px;
+    color:white;
+    transition: 1s;
+
+}
+.side-nav-link{
+    margin-bottom:30px;
+
+}
+.side-navbar-links a{
+    text-decoration: none;
+    color: white;
+}
+.side-navbar-links a:hover{
+    text-decoration:underline;
+    
+}
+/*header*/
+.header{
+    display:flex;
+    justify-content: center;
+    gap:50px;/*it gives a small gap between two div*/
+    padding: 50px;
+}
+.header-button{
+    padding:10px;
+    background-color: rgb(42, 90, 110);
+    color:rgb(255, 255, 255);
+    font-size: 15px;
+    border:none;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.service{
+    padding: 20px;
+}
+.service-container-1{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.service-container-2{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap:10px;
+}
+.service-container-2 div{
+    background-color: rgb(228, 230, 231);
+    padding:10px;
+}
+.new-arrival{
+    display:flex;
+    justify-content: space-around;
+    flex-wrap:wrap ;
+}
+.arrival-container{
+    position:relative;
+    flex-basis: 20%;
+}
+.new-arrival button{
+    padding-left:10%;
+    padding-right:10%;
+    padding-top:5%;
+    padding-bottom:5%;
+    margin-top: 10px;
+    color:rgb(12, 0, 0);
+    background-color: rgb(249, 246, 246);
+    border-radius: 10px;
+    border:none;
+    cursor: pointer;
+    position: absolute;
+    top:40%;
+    left: 20%;
+    opacity:90%
+}
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+.news input{
+    padding:11px;
+    width:80vw;/*viewpoint width(vw)*/
+    margin-bottom: 10px;
+    border: solid black;
+}
+.news button{
+    background-color:rgb(0, 16, 23);
+    color: rgb(245, 250, 255);
+    margin-top:10px;
+    padding: 10px;
+    border:none;
+    border-radius: 10px;
+}
+.footer{
+    margin-top: 20px;
+    padding:40px;
+    background-color:rgb(0, 44, 63); 
+    color:white
+}
+.product-section{
+    margin-top:20px;
+
+}
+.product-search{
+    width:80%;
+    border: solid black 2px;
+    border-radius: 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:10px;
+    margin:auto;/*this makes both to set at center*/
+
+}
+.product-search input{
+    border:none;
+    background-color: transparent;
+    width:100%;
+}
+.product-search input:focus{
+    outline:none;
+}
+.product{
+    padding:10px;
+    display:flex;
+    gap:10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+.product-box{
+    text-align: center;
+    flex-basis: 20%;
+}
+.backspace{
+    height: 50%;
+    width:50%;
+    background-color:rgb(0, 44, 63);  
+    color:white;
+    border-radius: 5px;
+    
+}
+.backspace div{
+    padding:20px;
+}
+.contact-us{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 30px;
+    margin-right: 30px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.backspace input{
+    width:100%;
+    border:none;
+    padding:10px
+}
+.backspace textarea{
+    width:90%;
+    border:none;
+    padding:35px;
+   
+}
+.backspace button{
+    margin: 20px;
+    padding-top:10px;
+    padding-bottom:10px ;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgb(65, 65, 134);
+    color:white;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer
+    
+   
+}
+.backspace input:focus{
+    outline: none;
+}
+.backspace textarea:focus{
+    outline: none;
+}
